@@ -41,5 +41,5 @@ Browser Forensics Pro is a **Windows desktop application** for forensic analysis
 ## Getting Help
 
 - 📧 Email: [browserforensic.pro@gmail.com](mailto:browserforensic.pro@gmail.com)
-- 🐛 Bugs & Features: [GitHub Issues](https://github.com/sharathkarnati/bfp/issues)
-- 💬 Discussions: [GitHub Discussions](https://github.com/sharathkarnati/bfp/discussions)
+- 🐛 Bugs & Features: [GitHub Issues](https://github.com/browserforensicpro/BFP/issues)
+- 💬 Discussions: [GitHub Discussions](https://github.com/browserforensicpro/BFP/discussions)
